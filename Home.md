@@ -12,3 +12,5 @@ I am using an alternative text for hyper link.
 # Process
 
 Blog : [Sini Blog](https://sini1919.github.io)
+
+See the changes History [[_history]]
